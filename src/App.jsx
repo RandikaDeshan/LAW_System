@@ -1,10 +1,11 @@
 import "./App.css";
 import Login_Page from "./pages/auth/Login_Page";
+import Layout_Page from "./pages/Layout_Page";
 
 function App() {
   return (
     <>
-      <Login_Page />
+      <Layout_Page />
     </>
   );
 }
